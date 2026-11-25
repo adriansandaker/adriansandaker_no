@@ -1,0 +1,32 @@
+name = "adriansandaker_no_v4"
+version = "1.0.0"
+target = "javascript"
+
+# Fill out these fields if you intend to generate HTML documentation or publish
+# your project to the Hex package manager.
+#
+# description = ""
+# licences = ["Apache-2.0"]
+# repository = { type = "github", user = "", repo = "" }
+# links = [{ title = "Website", href = "" }]
+#
+# For a full reference of all the available options, you can have a look at
+# https://gleam.run/documentation/gleam-toml-reference/
+
+[dependencies]
+gleam_stdlib = ">= 1.0.0 and < 2.0.0"
+lustre = ">= 5.7.1 and < 6.0.0"       # Application framework
+tiramisu = ">= 8.1.0 and < 9.0.0"     # ThreeJS bindings
+mork = ">= 1.12.3 and < 2.0.0"        # Markdown parsing
+rsvp = ">= 2.0.0 and < 3.0.0"
+envoy = ">= 1.2.0 and < 2.0.0"
+
+[dev_dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"
+lustre_dev_tools = ">= 2.4.0 and < 3.0.0"
+
+[tools.lustre.html]
+scripts = [
+  { type = "importmap", content = "{ \"imports\": { \"three\": \"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js\", \"three/addons/\": \"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/\" } }" },
+]
+links = [{ rel = "icon", href = "/assets/favicon.ico" }]
