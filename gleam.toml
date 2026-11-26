@@ -26,9 +26,8 @@ gleeunit = ">= 1.0.0 and < 2.0.0"
 lustre_dev_tools = ">= 2.4.0 and < 3.0.0"
 
 [tools.lustre.html]
-links = [{ rel = "icon", href = "assets/favicon.ico" }]
-
+links = [{ rel = "icon", href = "/favicon.ico" }]
+stylesheets = [{ href = "/styles.css" }]
 scripts = [
   { type = "importmap", content = "{ \"imports\": { \"three\": \"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js\", \"three/addons/\": \"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/\" } }" },
 ]
-stylesheets = [{ href = "assets/styles.css" }]

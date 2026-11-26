@@ -50,7 +50,9 @@ fn view(state: State) -> Element(api.Action) {
         #(
           post.id,
           html.div([], [
-            html.h2([], [html.text(post.slug)]),
+            html.h2([attribute.class("post-title")], [
+              html.text("> " <> post.title),
+            ]),
             element.unsafe_raw_html("", "section", [], post.html),
           ]),
         )
