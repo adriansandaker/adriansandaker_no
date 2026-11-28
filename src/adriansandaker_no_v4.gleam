@@ -1,22 +1,36 @@
+import action
 import components/page_footer/page_footer
 import components/page_header/page_header
+import feature/about/about_page
 import feature/blog/api
-import feature/blog/post
-import gleam/list
+import feature/blog/blog_page
+import feature/contact/contact_page
+import gleam/result
+import gleam/uri
 import lustre
-import lustre/attribute
 import lustre/effect
 import lustre/element.{type Element}
 import lustre/element/html
-import lustre/element/keyed
-import rsvp
+import modem
+import state
 
 fn init(_init: Nil) {
-  #(State(posts: [], loading: True, error: False), api.get_posts())
-}
+  let route =
+    modem.initial_uri()
+    |> result.map(fn(uri) { uri.path_segments(uri.path) })
+    |> fn(path) {
+      case path {
+        Ok(["home"]) -> action.Blog
+        Ok(["about"]) -> action.About
+        Ok(["contact"]) -> action.Contact
+        _ -> action.Blog
+      }
+    }
 
-type State {
-  State(posts: List(post.Post), loading: Bool, error: Bool)
+  #(
+    state.State(posts: [], loading: True, error: False, current_route: route),
+    api.get_posts(),
+  )
 }
 
 pub fn main() {
@@ -26,38 +40,48 @@ pub fn main() {
 }
 
 fn update(
-  state: State,
-  action: api.Action,
-) -> #(State, effect.Effect(api.Action)) {
+  state: state.State,
+  action: action.Action,
+) -> #(state.State, effect.Effect(action.Action)) {
   case action {
-    api.PostsFetched(Ok(posts)) -> #(
-      State(posts: posts, loading: False, error: False),
+    action.PostsFetched(Ok(posts)) -> #(
+      state.State(
+        posts: posts,
+        loading: False,
+        error: False,
+        current_route: state.current_route,
+      ),
       effect.none(),
     )
-    api.PostsFetched(Error(_)) -> #(
-      State(posts: state.posts, loading: False, error: True),
+    action.PostsFetched(Error(_)) -> #(
+      state.State(
+        posts: state.posts,
+        loading: False,
+        error: True,
+        current_route: state.current_route,
+      ),
+      effect.none(),
+    )
+    action.OnRouteChange(next_route) -> #(
+      state.State(
+        posts: state.posts,
+        loading: state.loading,
+        error: state.error,
+        current_route: next_route,
+      ),
       effect.none(),
     )
   }
 }
 
-fn view(state: State) -> Element(api.Action) {
+fn view(state: state.State) -> Element(action.Action) {
   html.div([], [
     page_header.element([]),
-    keyed.div(
-      [attribute.class("blog-posts")],
-      list.map(state.posts, fn(post) {
-        #(
-          post.id,
-          html.div([], [
-            html.h2([attribute.class("post-title")], [
-              html.text("> " <> post.title),
-            ]),
-            element.unsafe_raw_html("", "section", [], post.html),
-          ]),
-        )
-      }),
-    ),
+    case state.current_route {
+      action.Blog -> blog_page.element(state)
+      action.About -> about_page.element(state)
+      action.Contact -> contact_page.element(state)
+    },
     page_footer.element(),
   ])
 }

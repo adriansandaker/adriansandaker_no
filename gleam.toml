@@ -20,6 +20,8 @@ tiramisu = ">= 8.1.0 and < 9.0.0"     # ThreeJS bindings
 mork = ">= 1.12.3 and < 2.0.0"        # Markdown parsing
 rsvp = ">= 2.0.0 and < 3.0.0"
 envoy = ">= 1.2.0 and < 2.0.0"
+gleam_time = ">= 1.11.0 and < 2.0.0"
+modem = ">= 2.1.3 and < 3.0.0"
 
 [dev_dependencies]
 gleeunit = ">= 1.0.0 and < 2.0.0"

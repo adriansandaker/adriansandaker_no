@@ -1,9 +1,50 @@
+import gleam/list
+import lustre/attribute
 import lustre/element
 import lustre/element/html
+import lustre/element/keyed
+
+type SocialLink {
+  SocialLink(icon: String, title: String, href: String)
+}
+
+const socials = [
+  SocialLink("/svg/github.svg", "GitHub", "https://github.com/adriansandaker"),
+  SocialLink(
+    "/svg/linkedin.svg",
+    "LinkedIn",
+    "https://no.linkedin.com/in/adriansandaker",
+  ),
+]
 
 pub fn element() {
-  let message = "Made with ❤ by yours truly."
+  let first = "Made by hand, with "
+  let last = " by yours truly."
+  let heart = "❤"
   element.element("page-footer", [], [
-    html.footer([], [html.p([], [html.text(message)])]),
+    html.footer([], [
+      html.p([], [
+        html.text(first),
+        html.span([attribute.class("heart")], [html.text(heart)]),
+        html.text(last),
+      ]),
+      keyed.ul(
+        [attribute.class("socials-list")],
+        list.map(socials, fn(social_link) {
+          #(
+            social_link.href,
+            html.li([], [
+              html.a([attribute.href(social_link.href)], [
+                html.img([
+                  attribute.src(social_link.icon),
+                  attribute.width(24),
+                  attribute.height(24),
+                ]),
+              ]),
+            ]),
+          )
+        }),
+      ),
+    ]),
   ])
 }
