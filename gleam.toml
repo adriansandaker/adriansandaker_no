@@ -27,9 +27,12 @@ modem = ">= 2.1.3 and < 3.0.0"
 gleeunit = ">= 1.0.0 and < 2.0.0"
 lustre_dev_tools = ">= 2.4.0 and < 3.0.0"
 
+# Lustre TOML Reference
+# https://lustre-dev-tools.hexdocs.pm/toml-reference.html
 [tools.lustre.html]
 links = [{ rel = "icon", href = "/favicon.ico" }]
 stylesheets = [{ href = "/styles.css" }]
+title = "AdrianSandaker.no"
 scripts = [
   { type = "importmap", content = "{ \"imports\": { \"three\": \"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js\", \"three/addons/\": \"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/\" } }" },
 ]

@@ -3,6 +3,7 @@ import lib/utils/time
 import lustre/attribute
 import lustre/element.{type Element}
 import lustre/element/keyed
+import rsvp
 import state
 
 import lustre/element/html

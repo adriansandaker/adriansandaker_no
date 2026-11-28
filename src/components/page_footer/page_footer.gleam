@@ -18,15 +18,12 @@ const socials = [
 ]
 
 pub fn element() {
-  let first = "Made by hand, with "
-  let last = " by yours truly."
-  let heart = "❤"
   element.element("page-footer", [], [
     html.footer([], [
       html.p([], [
-        html.text(first),
-        html.span([attribute.class("heart")], [html.text(heart)]),
-        html.text(last),
+        html.text("Made by hand, with "),
+        html.span([attribute.class("heart")], [html.text("❤")]),
+        html.text(" by yours truly."),
       ]),
       keyed.ul(
         [attribute.class("socials-list")],
@@ -39,6 +36,7 @@ pub fn element() {
                   attribute.src(social_link.icon),
                   attribute.width(24),
                   attribute.height(24),
+                  attribute.title("My " <> social_link.title <> " page"),
                 ]),
               ]),
             ]),
