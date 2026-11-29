@@ -1,7 +1,6 @@
 import gleam/bool
 import gleam/io
 import gleam/list
-import lib/utils/url
 import lustre/attribute.{type Attribute}
 import lustre/element.{type Element}
 import lustre/element/html

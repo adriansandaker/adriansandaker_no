@@ -3,7 +3,7 @@ import lustre/element.{type Element}
 import lustre/element/html
 import state
 
-pub fn element(state: state.State) -> Element(message) {
+pub fn element(_state: state.State) -> Element(message) {
   element.element("page-about", [], [
     html.main([], [
       html.section([attribute.class("about-page")], [

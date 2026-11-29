@@ -10,14 +10,14 @@ pub type Route {
 
 pub fn on_route_change(uri: Uri) -> Action {
   case uri.path_segments(uri.path) {
-    ["blog"] -> OnRouteChange(Blog)
-    ["about"] -> OnRouteChange(About)
-    ["contact"] -> OnRouteChange(Contact)
-    _ -> OnRouteChange(Blog)
+    ["blog"] -> RouteChanged(Blog)
+    ["about"] -> RouteChanged(About)
+    ["contact"] -> RouteChanged(Contact)
+    _ -> RouteChanged(Blog)
   }
 }
 
 pub type Action {
   PostsFetched(Result(List(post.Post), rsvp.Error(String)))
-  OnRouteChange(Route)
+  RouteChanged(Route)
 }

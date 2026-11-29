@@ -1,4 +1,3 @@
-import lustre/attribute.{type Attribute}
 import lustre/element.{type Element}
 import lustre/element/html
 import state

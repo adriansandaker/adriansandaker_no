@@ -5,7 +5,6 @@ import feature/about/about_page
 import feature/blog/api
 import feature/blog/blog_page
 import feature/contact/contact_page
-import gleam/io
 import gleam/result
 import gleam/uri
 import lustre
@@ -63,7 +62,7 @@ fn update(
       ),
       effect.none(),
     )
-    action.OnRouteChange(next_route) -> #(
+    action.RouteChanged(next_route) -> #(
       state.State(
         posts: state.posts,
         loading: state.loading,
