@@ -8,8 +8,13 @@ pub fn element(attributes: List(Attribute(message))) -> Element(message) {
 
   element.element("page-header", attributes, [
     html.header([], [
-      html.h1([], [html.text(title)]),
-      html.nav([], [page_menu.element([])]),
+      html.h1([], [
+        html.a([attribute.href("/")], [
+          html.text("AdrianSandaker"),
+          html.span([attribute.class("darkened-tld")], [html.text(".no")]),
+        ]),
+      ]),
+      html.div([], [page_menu.element([])]),
     ]),
   ])
 }

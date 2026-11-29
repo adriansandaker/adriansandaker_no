@@ -18,9 +18,7 @@ pub fn element(state: state.State) -> Element(message) {
           ),
         ]),
         html.p([], [
-          html.text(
-            "~ please excuse the little riddle above, just trying to keep the bots at bay.",
-          ),
+          html.text("Excuse the little riddle."),
         ]),
       ]),
     ]),

@@ -18,13 +18,10 @@ pub fn element(state: state.State) -> Element(message) {
             post.id,
             html.div([], [
               html.h2([attribute.class("post-title")], [
-                html.text("> " <> post.title),
+                html.text(post.title),
               ]),
               html.small([attribute.class("published-time")], [
-                html.text(
-                  ">>> "
-                  <> time.get_formatted_time_from_string(post.published_at),
-                ),
+                html.text(time.get_formatted_time_from_string(post.published_at)),
               ]),
               element.unsafe_raw_html("", "section", [], post.html),
             ]),

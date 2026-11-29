@@ -5,6 +5,7 @@ import feature/about/about_page
 import feature/blog/api
 import feature/blog/blog_page
 import feature/contact/contact_page
+import gleam/io
 import gleam/result
 import gleam/uri
 import lustre

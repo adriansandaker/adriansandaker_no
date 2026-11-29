@@ -1,4 +1,4 @@
-import lustre/attribute.{type Attribute}
+import lustre/attribute
 import lustre/element.{type Element}
 import lustre/element/html
 import state
@@ -17,7 +17,7 @@ pub fn element(state: state.State) -> Element(message) {
         ]),
         html.p([], [
           html.text(
-            "In my day to day job you&apos;ll mostly find me doing frontend work, but I also enjoy tinkering with backend and devops technologies. I also like to dabble in AR and VR technologies on my spare time, mainly focusing on WebXR these days.",
+            "In my day to day job you'll mostly find me doing frontend work, but I also enjoy tinkering with backend and devops technologies. I also like to dabble in AR and VR technologies on my spare time, mainly focusing on WebXR these days.",
           ),
         ]),
         html.p([], [
