@@ -3,7 +3,6 @@ import lib/utils/time
 import lustre/attribute
 import lustre/element.{type Element}
 import lustre/element/keyed
-import rsvp
 import state
 
 import lustre/element/html
@@ -12,7 +11,7 @@ pub fn element(state: state.State) -> Element(message) {
   element.element("blog-page", [], [
     html.main([], [
       keyed.div(
-        [attribute.class("blog-posts")],
+        [attribute.class("blog__posts-list")],
         list.map(state.posts, fn(post) {
           #(
             post.id,

@@ -30,6 +30,9 @@ pub fn element(_state: state.State) -> Element(message) {
             "For more information, feel free to check out the links in the page footer.",
           ),
         ]),
+        html.p([], [
+          html.text("Thank you for stopping by. I am happy that you did."),
+        ]),
       ]),
     ]),
   ])

@@ -15,6 +15,7 @@ const socials = [
     "LinkedIn",
     "https://no.linkedin.com/in/adriansandaker",
   ),
+  SocialLink("/svg/medium.svg", "Medium", "https://medium.com/@adrian.sandaker"),
 ]
 
 pub fn element() {
@@ -34,8 +35,8 @@ pub fn element() {
               html.a([attribute.href(social_link.href)], [
                 html.img([
                   attribute.src(social_link.icon),
-                  attribute.width(24),
-                  attribute.height(24),
+                  attribute.width(36),
+                  attribute.height(36),
                   attribute.title("My " <> social_link.title <> " page"),
                 ]),
               ]),

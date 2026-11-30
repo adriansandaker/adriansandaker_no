@@ -1,5 +1,3 @@
-import gleam/bool
-import gleam/io
 import gleam/list
 import lustre/attribute.{type Attribute}
 import lustre/element.{type Element}
@@ -28,15 +26,6 @@ pub fn element(attributes: List(Attribute(message))) -> Element(message) {
           let href = page.href
 
           let is_active_path = href == current_path
-
-          io.print(
-            "Active path is "
-            <> href
-            <> " : "
-            <> bool.to_string(is_active_path)
-            <> " when current path is "
-            <> current_path,
-          )
           #(
             page.href,
             html.li([], [

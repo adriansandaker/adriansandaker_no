@@ -13,11 +13,13 @@ pub fn element(state: state.State) -> Element(message) {
         ]),
         html.p([], [
           html.text(
-            "My email is: [my first name] + [dot] + [my last name] + [at] + [gmail] + [dot] + [com].",
+            "My email is just my first and last name separated by dots, and its using that extremely common email service run by Google.",
           ),
         ]),
         html.p([], [
-          html.text("Excuse the little riddle."),
+          html.text(
+            "Or, click the social links on the bottom and contact me on a platform of your choice.",
+          ),
         ]),
       ]),
     ]),

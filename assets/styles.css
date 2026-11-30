@@ -19,18 +19,19 @@ body {
   display: grid;
   grid-template-rows: 2fr 7fr 1fr;
   min-height: 100vh;
-  /*animation: fade-in 200ms ease-in-out;*/
 }
 
 header h1 a {
-  color: rgb(222 222 222 / 0.8)
+  color: rgb(222 222 222 / 0.95)
 }
 
 footer {
-  opacity: 0.8;
+  border-top: 1px solid rgb(222 222 222 / 0.8);
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  opacity: 0.8;
+  place-items: center;
 }
 
 nav ul {
@@ -47,17 +48,6 @@ nav ul li a {
   text-decoration: none;
 }
 
-.post-title {
-  color: white;
-}
-
-.published-time {
-  font-weight: lighter;
-  color: white;
-  display: block;
-  margin-bottom: 2rem;
-}
-
 header {
   top: 0;
 }
@@ -66,19 +56,34 @@ footer {
   bottom: 0;
 }
 
-.blog-posts {
+.blog__posts-list {
   display: flex;
   flex-direction: column;
   gap: 2rem;
 }
 
-.darkened-tld {
-  opacity: 0.45;
+.blog__posts-list section a {
+  color: white;
 }
 
+.darkened-tld {
+  opacity: 0.68;
+}
 
 .heart {
   color: #ff2c72;
+}
+
+.post-title {
+  color: white;
+  margin-bottom: 0;
+}
+
+.published-time {
+  font-weight: lighter;
+  color: white;
+  display: block;
+  margin-bottom: 1rem;
 }
 
 .menu__active-item {

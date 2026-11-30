@@ -1,11 +1,11 @@
 @font-face {
-    font-family: "Ronzino";
-    src:
-        local("Ronzino"),
-        url("./fonts/ronzino/Ronzino-Bold.woff2") format("woff2"),
-        url("./fonts/ronzino/Ronzino-BoldOblique.woff2") format("woff2"),
-        url("./fonts/ronzino/Ronzino-Medium.woff2") format("woff2"),
-        url("./fonts/ronzino/Ronzino-MediumOblique.woff2") format("woff2"),
-        url("./fonts/ronzino/Ronzino-Oblique.woff2") format("woff2"),
-        url("./fonts/ronzino/Ronzino-Regular.woff2") format("woff2"),
+  font-family: "Ronzino";
+  src:
+    local("Ronzino"),
+    url("./fonts/ronzino/Ronzino-Bold.woff2") format("woff2"),
+    url("./fonts/ronzino/Ronzino-BoldOblique.woff2") format("woff2"),
+    url("./fonts/ronzino/Ronzino-Medium.woff2") format("woff2"),
+    url("./fonts/ronzino/Ronzino-MediumOblique.woff2") format("woff2"),
+    url("./fonts/ronzino/Ronzino-Oblique.woff2") format("woff2"),
+    url("./fonts/ronzino/Ronzino-Regular.woff2") format("woff2"),
 }

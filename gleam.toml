@@ -2,15 +2,7 @@ name = "adriansandaker_no_v4"
 version = "1.0.0"
 target = "javascript"
 
-# Fill out these fields if you intend to generate HTML documentation or publish
-# your project to the Hex package manager.
-#
-# description = ""
-# licences = ["Apache-2.0"]
-# repository = { type = "github", user = "", repo = "" }
-# links = [{ title = "Website", href = "" }]
-#
-# For a full reference of all the available options, you can have a look at
+# Gleam TOML reference
 # https://gleam.run/documentation/gleam-toml-reference/
 
 [dependencies]
@@ -31,11 +23,11 @@ lustre_dev_tools = ">= 2.4.0 and < 3.0.0"
 # https://lustre-dev-tools.hexdocs.pm/toml-reference.html
 [tools.lustre.html]
 links = [{ rel = "icon", href = "/favicon.ico" }]
-stylesheets = [{ href = "/styles.css" }]
 meta = [
   { name = "description", content = "The personal webpage of Adrian Sandaker" },
 ]
-title = "AdrianSandaker.no"
+stylesheets = [{ href = "/styles.css" }]
 scripts = [
   { type = "importmap", content = "{ \"imports\": { \"three\": \"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js\", \"three/addons/\": \"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/\" } }" },
 ]
+title = "AdrianSandaker.no"

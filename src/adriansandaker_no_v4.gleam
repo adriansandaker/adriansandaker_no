@@ -74,14 +74,18 @@ fn update(
   }
 }
 
+fn app_router(state: state.State) {
+  case state.current_route {
+    action.Blog -> blog_page.element(state)
+    action.About -> about_page.element(state)
+    action.Contact -> contact_page.element(state)
+  }
+}
+
 fn view(state: state.State) -> Element(action.Action) {
   html.div([], [
-    page_header.element([]),
-    case state.current_route {
-      action.Blog -> blog_page.element(state)
-      action.About -> about_page.element(state)
-      action.Contact -> contact_page.element(state)
-    },
+    page_header.element(),
+    app_router(state),
     page_footer.element(),
   ])
 }
