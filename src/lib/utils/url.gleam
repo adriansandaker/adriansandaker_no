@@ -1,13 +1,13 @@
-import action
 import gleam/uri.{type Uri}
+import message
 
-pub fn parse_route(uri: Uri) -> action.Route {
+pub fn parse_route(uri: Uri) -> message.Route {
   case uri.path_segments(uri.path) {
-    [] | [""] -> action.Blog
+    [] | [""] -> message.Blog
 
-    ["about"] -> action.About
-    ["contact"] -> action.Contact
+    ["about"] -> message.About
+    ["contact"] -> message.Contact
 
-    _ -> action.Blog
+    _ -> message.Blog
   }
 }

@@ -1,8 +1,8 @@
 import lustre/element.{type Element}
 import lustre/element/html
-import state
+import model
 
-pub fn element(state: state.State) -> Element(message) {
+pub fn element(_model: model.Model) -> Element(message) {
   element.element("page-contact", [], [
     html.main([], [
       html.section([], [
@@ -12,9 +12,7 @@ pub fn element(state: state.State) -> Element(message) {
           ),
         ]),
         html.p([], [
-          html.text(
-            "My email is just my first and last name separated by dots, and its using that extremely common email service run by Google.",
-          ),
+          html.text("My email is adrian dot sandaker at gmail dot com"),
         ]),
         html.p([], [
           html.text(

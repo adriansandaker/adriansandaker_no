@@ -8,7 +8,7 @@ pub type Route {
   Contact
 }
 
-pub fn on_route_change(uri: Uri) -> Action {
+pub fn on_route_change(uri: Uri) -> Message {
   case uri.path_segments(uri.path) {
     ["blog"] -> RouteChanged(Blog)
     ["about"] -> RouteChanged(About)
@@ -17,7 +17,7 @@ pub fn on_route_change(uri: Uri) -> Action {
   }
 }
 
-pub type Action {
+pub type Message {
   PostsFetched(Result(List(post.Post), rsvp.Error(String)))
   RouteChanged(Route)
 }

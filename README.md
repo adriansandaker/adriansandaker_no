@@ -1,20 +1,20 @@
-# adriansandaker_no_v4
+# adriansandaker_no
 
-[![Package Version](https://img.shields.io/hexpm/v/adriansandaker_no_v4)](https://hex.pm/packages/adriansandaker_no_v4)
-[![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://hexdocs.pm/adriansandaker_no_v4/)
+[![Package Version](https://img.shields.io/hexpm/v/adriansandaker_no)](https://hex.pm/packages/adriansandaker_no)
+[![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://hexdocs.pm/adriansandaker_no/)
 
 ```sh
-gleam add adriansandaker_no_v4@1
+gleam add adriansandaker_no@1
 ```
 ```gleam
-import adriansandaker_no_v4
+import adriansandaker_no
 
 pub fn main() -> Nil {
   // TODO: An example of the project in use
 }
 ```
 
-Further documentation can be found at <https://hexdocs.pm/adriansandaker_no_v4>.
+Further documentation can be found at <https://hexdocs.pm/adriansandaker_no>.
 
 ## Development
 

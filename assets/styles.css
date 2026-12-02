@@ -17,7 +17,7 @@ body {
 
 #app>div {
   display: grid;
-  grid-template-rows: 2fr 7fr 1fr;
+  grid-template-rows: 15fr 70fr 15fr;
   min-height: 100vh;
 }
 

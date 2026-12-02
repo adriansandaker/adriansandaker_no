@@ -1,6 +1,6 @@
-import action
 import feature/blog/post
 import lustre/effect
+import message
 import rsvp
 
 const api_base_url =
@@ -8,10 +8,10 @@ const api_base_url =
 
 const public_safe_content_key = "1d041314d958211eca62d6d9b2"
 
-pub fn get_posts() -> effect.Effect(action.Action) {
+pub fn get_posts() -> effect.Effect(message.Message) {
   let posts_url = api_base_url <> public_safe_content_key
   rsvp.get(
     posts_url,
-    rsvp.expect_json(post.decode_posts(), action.PostsFetched),
+    rsvp.expect_json(post.decode_posts(), message.PostsFetched),
   )
 }
