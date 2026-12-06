@@ -62,6 +62,10 @@ footer {
   gap: 2rem;
 }
 
+.blog__posts-list p {
+  margin: 1rem 0;
+}
+
 .blog__posts-list section a {
   color: white;
 }

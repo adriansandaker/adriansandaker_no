@@ -22,9 +22,9 @@ pub fn element() {
   element.element("page-footer", [], [
     html.footer([], [
       html.p([], [
-        html.text("Made by hand, with "),
+        html.text("Made with "),
         html.span([attribute.class("heart")], [html.text("❤")]),
-        html.text(" by yours truly."),
+        html.text(" by yours truly"),
       ]),
       keyed.ul(
         [attribute.class("socials-list")],
