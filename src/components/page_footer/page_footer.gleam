@@ -24,7 +24,7 @@ pub fn element() {
       html.p([], [
         html.text("Made with "),
         html.span([attribute.class("heart")], [html.text("❤")]),
-        html.text(" by yours truly"),
+        html.text(" by yours truly."),
       ]),
       keyed.ul(
         [attribute.class("socials-list")],

@@ -12,12 +12,7 @@ pub fn element(_model: model.Model) -> Element(message) {
         ]),
         html.p([], [
           html.text(
-            "I am a developer from Norway. I was born in 1990, I'm part danish, and I currently live in Oslo. I hold a master's degree in applied computer science from Østfold University College. ",
-          ),
-        ]),
-        html.p([], [
-          html.text(
-            "In my day to day job you'll mostly find me doing frontend work, but I also enjoy tinkering with backend and devops technologies. I also like to dabble in AR and VR technologies on my spare time, mainly focusing on WebXR these days.",
+            "I am a software developer from Norway. I was born in 1990, I'm part danish, and I currently live in Oslo. I hold a master's degree in applied computer science from Østfold University College.",
           ),
         ]),
         html.p([], [
