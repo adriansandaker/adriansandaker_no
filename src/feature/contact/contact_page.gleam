@@ -1,8 +1,7 @@
 import lustre/element.{type Element}
 import lustre/element/html
-import model
 
-pub fn element(_model: model.Model) -> Element(message) {
+pub fn element() -> Element(message) {
   element.element("page-contact", [], [
     html.main([], [
       html.section([], [

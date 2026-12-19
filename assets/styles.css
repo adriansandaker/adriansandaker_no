@@ -48,14 +48,6 @@ nav ul li a {
   text-decoration: none;
 }
 
-header {
-  top: 0;
-}
-
-footer {
-  bottom: 0;
-}
-
 .blog__posts-list {
   display: flex;
   flex-direction: column;

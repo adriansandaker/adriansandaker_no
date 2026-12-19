@@ -1,9 +1,8 @@
 import lustre/attribute
 import lustre/element.{type Element}
 import lustre/element/html
-import model
 
-pub fn element(_model: model.Model) -> Element(message) {
+pub fn element() -> Element(message) {
   element.element("page-about", [], [
     html.main([], [
       html.section([attribute.class("about-page")], [

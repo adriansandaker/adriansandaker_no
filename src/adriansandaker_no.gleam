@@ -77,8 +77,8 @@ fn update(
 fn app_router(model: model.Model) {
   case model.current_route {
     message.Blog -> blog_page.element(model)
-    message.About -> about_page.element(model)
-    message.Contact -> contact_page.element(model)
+    message.About -> about_page.element()
+    message.Contact -> contact_page.element()
   }
 }
 

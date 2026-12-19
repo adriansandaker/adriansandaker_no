@@ -22,7 +22,10 @@ lustre_dev_tools = ">= 2.4.0 and < 3.0.0"
 # Lustre TOML Reference
 # https://lustre-dev-tools.hexdocs.pm/toml-reference.html
 [tools.lustre.html]
-links = [{ rel = "icon", href = "/favicon.ico" }]
+links = [
+  { rel = "icon", href = "/favicon.ico" },
+  { rel = "manifest", href = "/manifest.json" },
+]
 meta = [
   { name = "description", content = "The personal webpage of Adrian Sandaker" },
 ]
